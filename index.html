@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Queen Mother of Harlem | Life of Dr. Delois Blakely</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: reverent, celebratory, archival — a legend's collected works, not a résumé
+   IDEA: a boxed-set record anthology — each era of her life is a "volume" with liner notes, framed in kente cloth
+   PICTURE: an arched portrait niche under a gold sunburst and crown, wrapped in a woven kente border
+   COLOUR and TYPE: oxblood ground, kente gold support, kente green accent; DM Serif Display + Work Sans
+   LAYOUT: full-bleed bands separated by woven kente strips; volumes as a tracklist; gallery as a masonry wall */
+:root{color-scheme:light dark;
+--ox:#5c1414;--ox2:#7a1f1a;--gold:#e7b53b;--gold2:#c8921f;--green:#1d6b3a;--red:#c0392b;--ink-d:#1c0f0a;
+--bg:light-dark(#fff8ec,#170b08);--ink:light-dark(#2a140d,#f6e9d3);--soft:light-dark(#6b4a3a,#c9b39a);
+--card:light-dark(#ffffff,#24130e);--line:light-dark(#ead8b8,#3d2219)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,48px)}h3{font-size:24px}
+p{margin:0 0 1em;max-width:68ch}a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.kente{height:22px;background:
+ repeating-linear-gradient(90deg,var(--gold) 0 34px,var(--green) 34px 46px,var(--gold) 46px 58px,var(--red) 58px 70px,var(--ink-d) 70px 76px,var(--gold) 76px 96px,var(--green) 96px 120px,var(--ink-d) 120px 126px);
+ box-shadow:inset 0 4px 0 rgba(0,0,0,.18),inset 0 -4px 0 rgba(0,0,0,.18)}
+.kente.thin{height:10px}
+.lede{font-size:19px;color:var(--soft)}
+.sub{font-size:14px;color:var(--soft)}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:var(--ox);color:#f8e7c4;border-bottom:3px solid var(--gold)}
+nav .wrap{display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px);flex-wrap:wrap}
+nav .mark{font-family:"DM Serif Display",serif;font-size:20px;margin-right:auto;text-decoration:none}
+nav .links{display:flex;gap:4px;flex-wrap:wrap}
+nav .links a{text-decoration:none;font-size:14px;padding:10px 10px;border-radius:6px}
+nav .links a:hover,nav .links a:focus-visible{background:rgba(231,181,59,.18);outline:none}
+/* hero */
+.hero{background:radial-gradient(120% 90% at 75% 20%,var(--ox2),var(--ox) 60%,#3a0b0b);color:#fbeed3;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(44px,6.4vw,84px)}
+.hero h1 em{display:block;font-size:.5em;color:var(--gold);font-style:italic;margin-bottom:10px}
+.hero .lede{color:#ecd6b0;margin-top:18px}
+.titles{list-style:none;padding:0;margin:26px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.titles li{border:1px solid rgba(231,181,59,.55);border-radius:999px;padding:7px 14px;font-size:14px;background:rgba(0,0,0,.18)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid var(--gold);cursor:pointer;font:600 15px "Work Sans",sans-serif}
+.btn.solid{background:var(--gold);color:var(--ink-d)}
+.btn.ghost{background:transparent;color:inherit}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.niche{position:relative;aspect-ratio:4/5;max-height:620px;width:100%}
+.niche svg{position:absolute;inset:0;width:100%;height:100%}
+.niche .photo{position:absolute;left:22%;right:22%;top:30%;bottom:9%;border-radius:999px 999px 10px 10px;overflow:hidden;background:#2b0d0b}
+.niche .photo img{width:100%;height:100%;object-fit:cover;object-position:center 12%;display:block}
+/* glance */
+.glance{background:var(--gold);color:var(--ink-d)}
+.glance .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.glance b{display:block;font-family:"DM Serif Display",serif;font-size:clamp(34px,4vw,48px);font-weight:400;line-height:1}
+.glance span{font-size:15px}
+/* volumes */
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:40px}
+.vols{list-style:none;padding:0;margin:0;border-top:2px solid var(--ink)}
+.vol{display:grid;grid-template-columns:110px minmax(0,1fr) minmax(0,1.4fr);gap:24px;padding:28px 0;border-bottom:1px solid var(--line)}
+.vol .no{font-family:"DM Serif Display",serif;font-size:44px;color:var(--gold2);line-height:1}
+.vol .yr{font-size:14px;color:var(--soft);font-weight:600;white-space:nowrap}
+.vol ul{margin:0;padding-left:1.1em}.vol li{margin-bottom:6px}
+/* degrees */
+.degrees{background:var(--gold);color:var(--ink-d)}
+.dgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
+.dip{background:#fffaf0;border-radius:6px;padding:26px 22px 22px;position:relative;box-shadow:0 10px 0 -4px var(--gold2),0 12px 24px rgba(60,20,0,.18);border:1px solid #e3c27a;text-align:center}
+.dip::before{content:"";position:absolute;inset:8px;border:2px solid var(--ox);border-radius:3px;pointer-events:none}
+.dip .yr{font-family:"DM Serif Display",serif;font-size:40px;color:var(--ox);line-height:1}
+.dip h3{font-size:21px;margin:10px 0 6px;color:var(--ink-d)}
+.dip p{margin:0 auto;font-size:15px;color:#5a3a26}
+.dip .seal{width:46px;height:46px;margin:14px auto 0;border-radius:50%;background:radial-gradient(circle at 35% 35%,#e05a4a,#8f1f17);box-shadow:inset 0 0 0 4px rgba(255,255,255,.25)}
+.dip.top{background:#fff3d6}
+@media(max-width:900px){.dgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.dgrid{grid-template-columns:1fr}}
+/* honors */
+.honors{background:var(--ox);color:#fbeed3}
+.aliases{background:#f6ead0}
+.qmc{margin-top:36px;background:var(--ox);color:#fbeed3;border-left:8px solid var(--gold);padding:26px 28px;border-radius:4px;max-width:820px}
+.qmc h3{color:var(--gold);font-size:30px;margin-top:4px}.qmc p{margin-top:10px;font-size:17px}.qmc .sub{color:#ecd6b0}
+.agroup{margin-top:34px}
+.agroup h3{font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:var(--ox);font-family:"Work Sans",sans-serif;font-weight:600}
+.alist{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:14px;list-style:none;padding:0}
+.alist li{position:relative;background:#fffaf0;border:1px solid #d9bf8a;border-left:6px solid var(--gold);padding:16px 18px 14px;border-radius:4px}
+.alist li:nth-child(3n+2){border-left-color:var(--green)}.alist li:nth-child(3n){border-left-color:var(--ox)}
+.alist b{display:block;font-family:"DM Serif Display",serif;font-weight:400;font-size:22px;line-height:1.15;color:var(--ink-d)}
+.alist span{display:block;font-size:14px;margin-top:6px;color:#5a4632}
+.hgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.honor{background:rgba(0,0,0,.22);border:1px solid rgba(231,181,59,.35);border-radius:12px;padding:22px;position:relative}
+.honor svg{width:34px;height:34px;margin-bottom:10px}
+.honor h3{font-size:21px;color:var(--gold)}
+.honor p{margin:8px 0 0;font-size:15px;color:#ecd6b0}
+.honor .yr{font-size:13px;color:#d9b97a;font-weight:600}
+.royal{list-style:none;padding:0;margin:16px 0 0;border-top:1px solid rgba(231,181,59,.35)}
+.royal li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid rgba(231,181,59,.35)}
+.royal b{color:var(--gold);font-weight:600}.royal span{color:#ecd6b0}
+@media(max-width:600px){.royal li{grid-template-columns:1fr;gap:2px}}
+/* lineage */
+.lineage{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:36px}
+.person{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;border-top:6px solid var(--green)}
+.person h3{margin-bottom:4px}
+/* works */
+.works{background:var(--green);color:#f3f0e2}
+.shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:36px}
+.item{display:grid;grid-template-columns:92px minmax(0,1fr);gap:18px;align-items:start}
+.cover{aspect-ratio:2/3;border-radius:4px 8px 8px 4px;box-shadow:6px 8px 0 rgba(0,0,0,.25);background:linear-gradient(90deg,rgba(0,0,0,.25) 0 6px,transparent 6px),var(--c,var(--gold));display:grid;place-items:end start;padding:8px;color:var(--ink-d);font:600 11px "Work Sans";line-height:1.2}
+.cover.disc{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--gold) 0 14%,#111 15% 17%,#1b1b1b 18% 100%);box-shadow:4px 6px 0 rgba(0,0,0,.25)}
+.item h3{font-size:20px;margin-bottom:6px}
+.item p{font-size:15px;margin:0;color:#dfe8d6}
+.buy{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.buy a{white-space:nowrap;display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:8px;background:var(--gold);color:var(--ink-d);font-weight:600;font-size:14px;text-decoration:none}.buy a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media(min-width:901px){.shelf{grid-template-columns:repeat(4,minmax(0,1fr))}.item.book{grid-column:span 2;grid-template-columns:150px minmax(0,1fr)}.item.book .cover{font-size:15px;padding:12px}.item.book h3{font-size:24px}}
+nav .links a.booklink{background:var(--gold);color:var(--ink-d);font-weight:600}
+nav .links a.donlink{border:2px solid var(--gold);font-weight:600}
+.donate{background:var(--green);color:#fbeed3;text-align:center}.donate .wrap{max-width:760px}.donate .sub{color:var(--gold)}.donate h2{color:#fff;margin-top:6px}
+.donate .lede{color:#e4efdc;margin:14px auto 0}.btn.big{min-height:56px;padding:0 40px;font-size:18px}.dnote{margin-top:12px;font-size:14px;color:#cfe0c6}.donate p{margin-left:auto;margin-right:auto}
+.btn[aria-disabled=true]{opacity:.6;cursor:default}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:999px;background:var(--gold);color:var(--ink-d);font-weight:600;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.3);border:2px solid var(--ox);transition:opacity .2s}
+.fab:focus-visible{outline:3px solid #fff;outline-offset:2px}.fab.off{opacity:0;pointer-events:none}
+@media(max-width:600px){nav .links{display:flex}nav .links a:not(.booklink):not(.donlink){display:none}}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.vcard{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;color:inherit}
+.vcard .play{aspect-ratio:16/9;display:grid;place-items:center;background:linear-gradient(160deg,var(--ox2),var(--ox))}
+.vcard .play span{width:64px;height:64px;border-radius:50%;background:var(--gold);display:grid;place-items:center}
+.vcard .play span::after{content:"";border-left:20px solid var(--ink-d);border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
+.vcard div.t{padding:14px 16px}.vcard b{display:block;font-size:17px}.vcard small{color:var(--soft);font-size:14px}
+.vcard:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+.vnote{margin-top:28px;padding:22px;border-left:6px solid var(--gold2);background:var(--card);border-radius:0 12px 12px 0}
+.vnote h3{margin-bottom:8px}
+/* causes */
+.causes{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.causes span{padding:12px 18px;border-radius:10px;background:var(--card);border:1px solid var(--line);font-weight:500}
+.causes span::before{content:"";display:inline-block;width:10px;height:10px;background:var(--gold2);transform:rotate(45deg);margin-right:10px}
+/* gallery */
+.gallery{background:light-dark(#fdf0d6,#1f0f0b)}
+.gtools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:24px 0 30px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 15px "Work Sans",system-ui,sans-serif;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ox);color:#fbeed3;border-color:var(--ox)}
+.filters button:focus-visible,.gitem:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+.upload{margin-left:auto}
+.upload input{position:absolute;opacity:0;width:1px;height:1px}
+.upload label{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;border:2px dashed var(--gold2);cursor:pointer;font-weight:600;font-size:15px}
+.masonry{columns:3 260px;column-gap:16px}
+.gitem{break-inside:avoid;margin:0 0 16px;border-radius:12px;overflow:hidden;background:var(--card);border:1px solid var(--line);cursor:zoom-in;display:block;width:100%;padding:0;text-align:left;color:inherit;font:inherit}
+.gitem img{display:block;width:100%;height:auto;background:repeating-linear-gradient(45deg,rgba(231,181,59,.18) 0 14px,transparent 14px 28px),var(--ox)}
+.filters .n{opacity:.7;font-size:13px}
+.gitem:hover img{filter:brightness(1.06)}
+.gitem .ph{aspect-ratio:4/5;background:
+ repeating-linear-gradient(45deg,rgba(231,181,59,.22) 0 14px,transparent 14px 28px),
+ linear-gradient(160deg,var(--ox2),var(--ox));display:grid;place-items:center;color:#f3d48b;font-size:13px;text-align:center;padding:16px}
+.gitem figcaption{padding:10px 14px;font-size:14px}
+.gitem small{display:block;color:var(--soft);font-size:13px}
+.lightbox{position:fixed;inset:0;background:rgba(15,5,3,.92);display:none;z-index:50;align-items:center;justify-content:center;padding:24px;flex-direction:column;gap:14px}
+.lightbox.on{display:flex}
+.lightbox img{max-width:min(1100px,100%);max-height:78vh;border-radius:8px;border:4px solid var(--gold)}
+.lightbox p{color:#fbeed3;text-align:center;margin:0}
+.lb-btns{display:flex;gap:10px}
+.lb-btns button{min-width:48px;min-height:48px;border-radius:8px;border:2px solid var(--gold);background:transparent;color:#fbeed3;font-size:18px;cursor:pointer}
+/* voice + press */
+.quote{background:var(--ox);color:#fbeed3;text-align:center}
+.quote blockquote{font-family:"DM Serif Display",serif;font-style:italic;font-size:clamp(30px,4.4vw,52px);line-height:1.1;margin:0 auto;max-width:22ch}
+.quote cite{display:block;margin-top:18px;font-style:normal;color:var(--gold);font-size:15px}
+.press{list-style:none;padding:0;margin:30px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+.press li{padding:16px 0;border-bottom:1px solid var(--line)}
+.press a{font-weight:600;text-decoration-color:var(--gold2);text-underline-offset:3px}
+footer{background:var(--ink-d);color:#e8d5b4;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
+footer h3{color:var(--gold);font-size:26px}
+@media(max-width:900px){.hero .wrap,.head{grid-template-columns:1fr}.niche{max-width:460px;margin:0 auto}.hgrid,.lineage{grid-template-columns:repeat(2,minmax(0,1fr))}.glance .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.hgrid,.lineage,.press{grid-template-columns:1fr}.vol{grid-template-columns:1fr;gap:8px}.upload{margin-left:0}nav .links{display:none}}
+@media(prefers-reduced-motion:no-preference){.rays{transform-origin:200px 180px;animation:spin 90s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main"><div class="wrap">
+  <a class="mark" href="#top">Queen Mother</a>
+  <div class="links">
+    <a href="#chronicle">The Chronicle</a><a href="#degrees">Degrees</a><a href="#honors">Titles &amp; Honors</a><a href="#aliases">Aliases</a><a href="#lineage">Lineage</a>
+    <a href="#works" class="booklink">Her books</a><a href="#watch">Watch</a><a href="#gallery">Gallery</a><a href="#press">Press</a><a href="#donate" class="donlink">Donate</a>
+  </div>
+</div></nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero band" id="top"><div class="wrap">
+  <div>
+    <h1><em>Queen Mother of Harlem</em>Life of Dr.&nbsp;Delois&nbsp;Blakely</h1>
+    <p class="lede">Former Franciscan nun turned "Harlem Street Nun," educator, Pan-Africanist and humanitarian. For more than five decades she has carried the needs of Harlem's mothers and children to City Hall, to the African continent and to the United Nations.</p>
+    <ul class="titles">
+      <li>Community Mayor of Harlem</li><li>Goodwill Ambassador to Africa</li>
+      <li>Successor to Queen Mother Audley Moore</li><li>Founder, New Future Foundation</li>
+    </ul>
+    <div class="cta"><a class="btn solid" href="#chronicle">Explore her legacy</a><a class="btn ghost" href="#works">Read her books</a><a class="btn ghost" href="#gallery">View the gallery</a></div>
+  </div>
+  <div class="niche" aria-hidden="true">
+    <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f6cf63"/><stop offset="1" stop-color="#b7801a"/></linearGradient>
+        <pattern id="kp" width="40" height="16" patternUnits="userSpaceOnUse">
+          <rect width="40" height="16" fill="#e7b53b"/><rect x="12" width="6" height="16" fill="#1d6b3a"/><rect x="22" width="5" height="16" fill="#c0392b"/><rect x="31" width="3" height="16" fill="#1c0f0a"/>
+          <rect y="6" width="12" height="4" fill="#1c0f0a" opacity=".55"/></pattern>
+      </defs>
+      <g class="rays" opacity=".55">
+        <g id="ray"><polygon points="200,180 192,0 208,0" fill="#e7b53b"/></g>
+        <use href="#ray" transform="rotate(15 200 180)"/><use href="#ray" transform="rotate(30 200 180)"/><use href="#ray" transform="rotate(45 200 180)"/><use href="#ray" transform="rotate(60 200 180)"/><use href="#ray" transform="rotate(75 200 180)"/><use href="#ray" transform="rotate(90 200 180)"/><use href="#ray" transform="rotate(-15 200 180)"/><use href="#ray" transform="rotate(-30 200 180)"/><use href="#ray" transform="rotate(-45 200 180)"/><use href="#ray" transform="rotate(-60 200 180)"/><use href="#ray" transform="rotate(-75 200 180)"/><use href="#ray" transform="rotate(-90 200 180)"/>
+      </g>
+      <!-- kente-wrapped arch -->
+      <path d="M60 480 V230 a140 140 0 0 1 280 0 V480 Z" fill="url(#kp)"/>
+      <path d="M60 480 V230 a140 140 0 0 1 280 0 V480" fill="none" stroke="#1c0f0a" stroke-opacity=".35" stroke-width="3"/>
+      <path d="M84 480 V232 a116 116 0 0 1 232 0 V480 Z" fill="#2b0d0b"/>
+      <!-- silhouette shown until portrait loads -->
+      <g fill="#4a1a15"><ellipse cx="200" cy="268" rx="46" ry="56"/><path d="M110 470 q8-110 90-120 q82 10 90 120 Z"/><path d="M150 230 q50-70 100 0 q4-50-50-60 q-54 10-50 60Z" fill="#5c241c"/></g>
+      <!-- crown -->
+      <g transform="translate(200 92)">
+        <path d="M-64 30 L-54 -18 L-30 10 L0 -34 L30 10 L54 -18 L64 30 Z" fill="url(#g)" stroke="#7a4f0d" stroke-width="2"/>
+        <rect x="-66" y="28" width="132" height="16" rx="3" fill="url(#kp)" stroke="#7a4f0d" stroke-width="2"/>
+        <circle cy="-36" r="7" fill="#c0392b"/><circle cx="-55" cy="-20" r="5" fill="#1d6b3a"/><circle cx="55" cy="-20" r="5" fill="#1d6b3a"/>
+      </g>
+      <!-- base plinth -->
+      <rect x="40" y="476" width="320" height="24" fill="url(#g)"/>
+    </svg>
+    <!-- PORTRAIT: drop her main portrait at images/portrait.jpg -->
+    <div class="photo"><img src="images/portrait.jpg" alt="Portrait of Queen Mother Dr. Delois Blakely" onerror="this.parentNode.style.display='none'"></div>
+  </div>
+</div></header>
+<div class="kente"></div>
+
+<!-- ============ AT A GLANCE ============ -->
+<section class="glance band" aria-label="At a glance"><div class="wrap">
+  <div><b>1958</b><span>Enters the Franciscan Handmaids of Mary as a teenager</span></div>
+  <div><b>1969</b><span>Founds the New Future Foundation in Harlem</span></div>
+  <div><b>1995</b><span>Sworn in as Community Mayor of Harlem</span></div>
+  <div><b>~40 yrs</b><span>Of advocacy at the United Nations</span></div>
+</div></section>
+<div class="kente thin"></div>
+
+<!-- ============ THE CHRONICLE (discography of a life) ============ -->
+<section class="band" id="chronicle"><div class="wrap">
+  <div class="head">
+    <h2>The Chronicle: a life in volumes</h2>
+    <p class="lede">Like a master's collected recordings, her story plays in movements, each one building on the last.</p>
+  </div>
+  <ol class="vols" id="vols"></ol>
+  <p class="sub" style="margin-top:16px">* Drawn from Queen Mother's own published biography.</p>
+</div></section>
+<div class="kente"></div>
+
+<!-- ============ DEGREES ============ -->
+<section class="degrees band" id="degrees"><div class="wrap">
+  <h2>Academic degrees</h2>
+  <p style="font-size:19px;margin-top:14px">She never finished high school. She went on to earn degrees from The Catholic University of America's affiliate college, two master's degrees from Harvard and Columbia, and a doctorate from Columbia's Teachers College.</p>
+  <div class="dgrid" id="dgrid"></div>
+</div></section>
+<div class="kente thin"></div>
+
+<!-- ============ TITLES & HONORS ============ -->
+<section class="honors band" id="honors"><div class="wrap">
+  <h2>Titles &amp; honors</h2>
+  <p class="lede" style="color:#ecd6b0;margin-top:14px">Recognized by Harlem, by traditional African leadership, and by the world's institutions.</p>
+  <div class="hgrid" id="hgrid"></div>
+  <h3 style="color:var(--gold);margin-top:44px">Royal titles by kingdom</h3>
+  <ul class="royal" id="royal"></ul>
+</div></section>
+<div class="kente thin"></div>
+
+<!-- ============ ALIASES ============ -->
+<section class="aliases band" id="aliases"><div class="wrap">
+  <h2>Aliases</h2>
+  <p class="lede" style="margin-top:14px">The names she has been given across Harlem, the African continent and the United Nations.</p>
+  <div id="agroups"></div>
+</div></section>
+<div class="kente thin"></div>
+
+<!-- ============ LINEAGE ============ -->
+<section class="band" id="lineage"><div class="wrap">
+  <div class="head">
+    <h2>Lineage &amp; mentors</h2>
+    <p class="lede">A Queen Mother is raised by giants. These are the elders and statespeople who shaped her calling.</p>
+  </div>
+  <div class="lineage" id="people"></div>
+</div></section>
+<div class="kente"></div>
+
+<!-- ============ WORKS ============ -->
+<section class="works band" id="works"><div class="wrap">
+  <h2>Published works &amp; recordings</h2>
+  <p class="lede" style="color:#dfe8d6;margin-top:14px">Her autobiography series, her music and poetry, and the songs written in her honor.</p>
+  <div class="shelf" id="shelf"></div>
+</div></section>
+<div class="kente thin"></div>
+
+<!-- ============ WATCH ============ -->
+<section class="band" id="watch"><div class="wrap">
+  <div class="head">
+    <h2>Watch &amp; listen</h2>
+    <p class="lede">Video of the Queen Mother in her own voice, and tributes made in her honor.</p>
+  </div>
+  <div class="vgrid" id="vgrid"></div>
+  <div class="vnote"><h3>The New Future Foundation documentary</h3><p>In the Foundation's early years, film students from New York University and Yeshiva University made a documentary about its work, narrated by Mo Patterson and featuring Judge William H. Booth, Shirley Chisholm, Edward I. Koch and Mayor Abe Beame. No copy has been found online yet. The Foundation's archive, NYU's Tisch School film archive or Yeshiva University's library may hold it. When a copy is found, it will be added here.</p></div>
+</div></section>
+<div class="kente thin"></div>
+
+<!-- ============ CAUSES ============ -->
+<section class="band" id="causes"><div class="wrap">
+  <h2>The causes she carries</h2>
+  <div class="causes">
+    <span>Women &amp; girls</span><span>Youth &amp; children</span><span>Education</span><span>Human rights</span>
+    <span>Reparations</span><span>Ending poverty</span><span>Economic &amp; social development</span><span>The African Diaspora</span>
+  </div>
+  <div class="qmc">
+    <div class="sub">Signature initiative</div>
+    <h3>Queen Mother Coffee</h3>
+    <p>Created to build partnerships between women in Africa and the United States and to empower women farmers, the backbone of their countries' agriculture. She launched it at the United Nations in 2006 during the Commission on the Status of Women with Harlem Women International, then brought it home to Harlem on International Women's Day with women from around the world. During the CSW she has also presented it at Harlem's Apollo Theater.</p>
+  </div>
+</div></section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery band" id="gallery"><div class="wrap">
+  <div class="head">
+    <h2>The gallery</h2>
+    <p class="lede">From the African American Day Parade to the United Nations: a living record of the Queen Mother among her people.</p>
+    <p style="margin-top:14px"><a class="btn solid" href="#gallery-world">New: Around the world</a></p>
+  </div>
+  <div class="gtools">
+    <div class="filters" id="filters" role="group" aria-label="Filter photos"></div>
+    <div class="upload"><input type="file" id="pick" accept="image/*" multiple><label for="pick">Preview new photos</label></div>
+  </div>
+  <div class="masonry" id="masonry"></div>
+  <div style="text-align:center;margin-top:28px"><button type="button" class="btn solid" id="more" hidden></button></div>
+</div></section>
+<a href="#works" class="fab" id="fab">Get her books</a>
+<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <img id="lbimg" alt=""><p id="lbcap"></p>
+  <div class="lb-btns"><button id="lbprev" aria-label="Previous">‹</button><button id="lbclose" aria-label="Close">✕</button><button id="lbnext" aria-label="Next">›</button></div>
+</div>
+
+<!-- ============ IN HER WORDS ============ -->
+<section class="quote band"><div class="wrap">
+  <blockquote>“The ancestors brought me here in a storm.”</blockquote>
+  <cite>Queen Mother Dr. Delois Blakely, Tulsa, 2021</cite>
+</div></section>
+<div class="kente thin"></div>
+
+<!-- ============ PRESS ============ -->
+<section class="band" id="press"><div class="wrap">
+  <h2>In the press, around the world</h2>
+  <p class="lede" style="margin-top:12px">Coverage from New York to Mexico, France, Switzerland and England.</p>
+  <ul class="press" id="presslist"></ul>
+</div></section>
+
+<!-- ============ DONATE ============ -->
+<section class="donate band" id="donate"><div class="wrap">
+  <div class="sub">Stand with the Queen Mother</div>
+  <h2>Support her work</h2>
+  <p class="lede">For more than five decades she has served Harlem's children and families and carried their needs to the world. Your gift helps continue that work.</p>
+  <p style="margin-top:22px"><a class="btn solid big" id="donatebtn" href="#donate">Donate</a></p>
+  <p class="dnote" id="donatenote">Online giving opens soon.</p>
+</div></section>
+
+<div class="kente"></div>
+<footer class="band"><div class="wrap">
+  <div><h3>Queen Mother Dr. Delois Blakely</h3><p>Community Mayor of Harlem · Goodwill Ambassador to Africa</p></div>
+  <div><p><b>New Future Foundation, Inc.</b><br>Harlem, New York</p><p class="sub" style="color:#bfa680">Contact and booking details to come.</p></div>
+</div></footer>
+
+<script src="gallery.js"></script>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------- THE CHRONICLE ---------- */
+const VOLS=[
+ {no:'I',yr:'Early years',t:'Florida roots',d:'Raised in Fort Lauderdale, Florida. After her mother died, her father raised five daughters. She came to Harlem at sixteen.'},
+ {no:'II',yr:'1958 – 1968',t:'Sister Noelita Marie',d:'Ten years with the Franciscan Handmaids of the Most Pure Heart of Mary, Harlem\'s Black Catholic order.',l:['B.S., Religious Education, 1965 (Franciscan Handmaids college, affiliated with The Catholic University of America)']},
+ {no:'III',yr:'1969',t:'The Harlem Street Nun',d:'She leaves the convent to take her ministry to the streets and founds the New Future Foundation to serve mothers, children and youth.',l:['Original board: Judge William H. Booth, Chairman; Congresswoman Shirley Chisholm, Honorary Chairperson; Delois Blakely, President','Congressman Edward I. Koch is the first to herald the Foundation\'s platform','April 13, 1973: groundbreaking celebration in the Great Hall of the New York Chamber of Commerce on Wall Street. Percy Sutton presents Proclamations of Youth Excellence, and Shirley Chisholm pledges to do all she can to support the dream','Film students from New York University and Yeshiva University make a documentary about the Foundation, narrated by Mo Patterson','1982: the Foundation purchases a Harlem house on West 142nd Street to serve mothers and children']},
+ {no:'IV',yr:'1981 – 1990',t:'The Scholar',d:'A decade of study that took her from Cambridge to East and West Africa.',l:['Community Fellow, MIT, 1981–82','Master of Education, Harvard University, 1982','Master of Education, Teachers College, Columbia University, 1983','Education Policy Fellow, International Education Leadership (IEL), 1982–83','Fulbright Scholar, Tanzania and Nigeria, 1984–85','Doctor of Education, Teachers College, Columbia University, 1990']},
+ {no:'V',yr:'Two decades',t:'At the side of Queen Mother Moore',d:'For about twenty years she served as assistant to Queen Mother Audley Moore, the civil rights and reparations leader, and became her successor.',l:['1990: brings Queen Mother Moore to meet Nelson Mandela in Lusaka, Zambia, after his release','1996: assists in the enstoolment of Winnie Mandela at the Victoria Theater, 125th Street']},
+ {no:'VI',yr:'1982 – 1995',t:'Community Mayor of Harlem',d:'Installed as Community Mayor of Harlem by the Community Mayors organization, then sworn in at City Hall by Mayor Rudolph Giuliani. Recognized as the first woman to hold the honor, she took on a mandate to serve youth, families and the community.',l:['1982: first known by the title Deputy Mayor of Harlem','1995: the title becomes Community Mayor of Harlem']},
+ {no:'VII',yr:'Ongoing',t:'Ambassador to the world',d:'Goodwill Ambassador to Africa and a voice for the African Diaspora at the United Nations.',l:['1979: U.S. Honorary Commissioner for the International Year of the Child*','1983: brings the first African American NASA astronaut to Harlem public schools*','1984: attends the launch and landing of astronaut Ronald McNair at Kennedy Space Center*','1986–1988: Senior Advisor to the UNDP Technology Group*','1988: brought forward by Manhattan Republican chairman State Senator Roy M. Goodman to run as the Republican candidate for the New York State Assembly in Harlem, on the ticket headed by George H. W. Bush in his first run for president','1990: part of the protocol entourage at Nelson Mandela\'s first address to the United Nations*','1992: Co-Chair, Metro UNICEF, for the Day of the African Child*','1998: facilitator at the UN Youth Conference in Portugal*','1999–2007: leads the U.S. delegation returning African nationals home for burial, including Amadou Diallo to Guinea, Ousmane Zango to Burkina Faso and the Soumare and Magassa families to Mali','2002 (December 10): protests the possible war with Iraq outside the U.S. Mission to the United Nations','2003: recognized as Queen Mother at the naming ceremony of the African Burial Ground monument*','2003: described in the press as "an unabashed Republican" during the contest over Harlem\'s honorary mayoralty','2004: joins as a plaintiff in a lawsuit seeking reparations from companies tied to the slave trade','2006: launches Queen Mother Coffee at the UN during the Commission on the Status of Women*','2008: fact-finding mission to Uganda with the U.S. Conference of Black Mayors*','2009: presses newly elected leaders, including President Obama, to champion reparations for slavery','2009: named Ambassador of Goodwill at FESMAN III, the World Festival of Black Arts in Dakar, Senegal*','2013–2014: artist Paweł Althamer\'s monumental sculpture Queen Mother of Reality, dedicated to her, is shown in Brooklyn and at Socrates Sculpture Park, Queens','2014 (May 10): marches from Harlem to the Nigerian consulate in solidarity with the abducted Chibok schoolgirls','2015: moderates the U.N. Women and New Future Foundation forum reuniting the Queen Mothers of Africa for CSW 59/Beijing+20, on founding an all-girls school in Ghana','2015: attends the unveiling of the UN\'s permanent slavery memorial, "The Ark of Return"','2016: leads an African Naming Ceremony at the Kwanzaa celebration, African Burial Ground National Monument','2017: takes part in the UN\'s Human Rights Day special event launching the 70th-anniversary campaign for the Universal Declaration of Human Rights','2014: delivers New Future Foundation\'s statement to the UN on ending extreme poverty by 2030','2018: honored as a Frontier SDG Hero for gender equality (SDG 5)','2018 (September): flies to Accra, Ghana, for the state funeral of former UN Secretary-General Kofi Annan, with whom she had worked for close to 10 years','2021: travels to Tulsa for the Race Massacre centennial and delivers an open letter on reparations','2022: addresses the Mexican Congress\'s Parliament of Sustainable Peace for Indigenous Peoples, Mexico–Africa','2023: International Women\'s Day lecture in Tepeaca, Puebla, Mexico','2024: speaks at the 2nd Global Mazu Cultural Forum at UN Headquarters','China: lectures on "Power of Young People in Engineering" at North China Electric Power University','2023: New Yorkers Against Injustice rally at her Harlem home','2025: Harlem rallies behind her fight to reclaim the New Future Foundation house','2025: as Queen Mother, heads the Kingdom of Kush, a symbolic micronation project in Bir Tawil covered by European media','2026 (March 25): lays a wreath at the Ark of Return with President John Mahama of Ghana on the International Day of Remembrance of the Victims of Slavery','2026 (March): publicly offers her support to First Lady Melania Trump in her work for children worldwide','2026 (March 31): closes a UN-linked Women\'s History Month ceremony, hailing the Commission on the Status of Women for meeting with First Lady Melania Trump','2026 (April 29): welcomes King Charles III to Harlem Grown with a call for reparations to fund farmland for youth','2026: honored guest at Africa Day at City Hall','2026: Honorary Guest of the 57th African American Day Parade','2026 (September): supporters fill the courtroom at her eviction hearing, which is postponed','2026 (September): opens the second day of the 20th International Human Rights Summit at the United Nations with a blessing','2026: Guest of Honor at the Grand Summit for Haiti, Washington, D.C.','2026 (November 18): she and the New Future Foundation file a federal lawsuit in the Southern District of New York over her Harlem home','Received in the Oval Office by Presidents Jimmy Carter, George W. Bush and Joe Biden']},
+ {no:'VIII',yr:'2011 – 2013',t:'The Sister Act claim',d:'She sued Disney and Sony, saying the 1992 film Sister Act drew on her life and her 1987 autobiography, The Harlem Street Nun. The New York Supreme Court dismissed the case in 2013 without awarding damages.'}
+];
+document.getElementById('vols').innerHTML=VOLS.map(v=>`<li class="vol"><div><div class="no">${esc(v.no)}</div><div class="yr">${esc(v.yr)}</div></div><h3>${esc(v.t)}</h3><div><p>${esc(v.d)}</p>${v.l?`<ul>${v.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}</div></li>`).join('');
+
+/* ---------- DEGREES ---------- */
+const DEGREES=[
+ {y:'1965',t:'Bachelor of Science',f:'Religious Education',s:'Franciscan Handmaids of the Most Pure Heart of Mary College, affiliated with The Catholic University of America'},
+ {y:'1982',t:'Master of Education',f:'Ed.M.',s:'Harvard University',top:1},
+ {y:'1983',t:'Master of Education',f:'Ed.M.',s:'Teachers College, Columbia University',top:1},
+ {y:'1990',t:'Doctor of Education',f:'Ed.D.',s:'Teachers College, Columbia University',top:1,x:'Dissertation: "Education for Self-Reliance": Education and National Development in Tanzania. Sponsor: William C. Sayres. Catalogued under the name Delois Mollel-Blakely.'}
+];
+document.getElementById('dgrid').innerHTML=DEGREES.map(d=>`<div class="dip${d.top?' top':''}"><div class="yr">${esc(d.y)}</div><h3>${esc(d.t)}</h3><p><b>${esc(d.f)}</b></p><p>${esc(d.s)}</p>${d.x?`<p style="margin-top:10px;font-size:14px;font-style:italic">${esc(d.x)}</p>`:''}<div class="seal"></div></div>`).join('');
+
+/* ---------- HONORS ---------- */
+const STAR='<svg viewBox="0 0 34 34"><path d="M17 2l4 11h11l-9 7 3 12-9-7-9 7 3-12-9-7h11z" fill="#e7b53b"/></svg>';
+const HONORS=[
+ {t:'Community Mayor of Harlem',y:'1995',d:'Installed by the Community Mayors and sworn in at City Hall by Mayor Rudolph Giuliani, to serve youth, families and the community.'},
+ {t:'Traditional ruler of African kingdoms',y:'Royal stools',d:'A traditional ruler official in many kingdoms across Africa, honored by royal houses for her service to the continent and its Diaspora.'},
+ {t:'Queen Mother of the African Diaspora in America',y:'Ghana',d:'Enstooled in Ghana as a Nana (Queen Mother) and recognized by Ashanti leadership.'},
+ {t:'Goodwill Ambassador to Africa',y:'UN',d:'Works with the African Union and African nations on women, children and human rights, reporting to the United Nations.'},
+ {t:'Frontier SDG Hero',y:'SDG 5',d:'Recognized for advancing gender equality through the Decade of Women campaign.'},
+ {t:'UN Decade of Women honoree',y:'Wolverhampton',d:'Honored in partnership with the UN Decade of Women and the University of Wolverhampton.'},
+ {t:'Fulbright Scholar',y:'1984–85',d:'Research and teaching in Tanzania and Nigeria.'},
+ {t:'Queen Mother of Reality',y:'2013–14',d:'Monumental sculpture by artist Paweł Althamer, dedicated to and inspired by her, shown in Brooklyn and at Socrates Sculpture Park.'},
+ {t:'Ambassador of Goodwill, FESMAN III',y:'2009',d:'Named at the World Festival of Black Arts in Dakar, Senegal.'},
+ {t:'U.S. Honorary Commissioner',y:'1979',d:'International Year of the Child.'},
+ {t:'Queen Mother Award',y:'Black Liberation Church',d:'Honoree at the church\'s first-anniversary celebration.'},
+ {t:'Wreath-laying at the Ark of Return',y:'2026',d:'Alongside President John Mahama of Ghana at the United Nations.'},
+ {t:'Guest lecturer, North China Electric Power University',y:'China',d:'"Power of Young People in Engineering," with IEEE PES Women in Power.'},
+ {t:'Honored guest, Africa Day at City Hall',y:'2026',d:'Recognized for decades of advocacy and moral leadership in Harlem.'},
+ {t:'African Naming Ceremony, Kwanzaa',y:'2016',d:'Led the naming ceremony at the African Burial Ground National Monument.'},
+ {t:'Honorary Guest',y:'2026',d:'57th Annual African American Day Parade, Harlem.'},
+ {t:'Marshal, Nigeria Day Parade',y:'New York',d:'Honored as a Marshal of the Nigerian Independence Day Parade.'},
+ {t:'Guest of Honor, Grand Summit for Haiti',y:'Oct 2026',d:'Resolution for Haiti: Unity, Peace, Democratic Renewal, Washington, D.C.'}
+];
+document.getElementById('hgrid').innerHTML=HONORS.map(h=>`<div class="honor">${STAR}<div class="yr">${esc(h.y)}</div><h3>${esc(h.t)}</h3><p>${esc(h.d)}</p></div>`).join('');
+
+/* ---------- ROYAL TITLES ----------
+   Add one line per kingdom: k = kingdom / traditional area, c = country, t = title or stool name, y = year */
+const ROYAL=[
+ {k:'Kpando, Volta Region (also reported as Amapondo)',c:'Ghana',t:'Enstooled as Nana (Queen Mother)',y:'1995'},
+ {k:'Ashanti Kingdom',c:'Ghana',t:'Received by the Asantehene and sent to the Asantehemaa, Nana Afia Kobi Serwaa Ampem II, to be blessed as Nana (Queen Mother) of North America, Queen Mother in America for the Diaspora',y:'1995'},
+ {k:'Maasai people',c:'East Africa',t:'Initiated in a separate ceremony by the Maasai',y:''}
+];
+document.getElementById('royal').innerHTML=ROYAL.map(r=>`<li><b>${esc(r.k)}</b><span>${esc(r.t)}</span><span>${esc([r.c,r.y].filter(Boolean).join(' · '))}</span></li>`).join('');
+
+/* ---------- ALIASES ---------- */
+const ALIASES=[
+ {g:'Honorifics',items:[
+  ['Queen Mother of Harlem','Her best-known title, carried for five decades of service to Harlem'],
+  ['Queen Mother United Nations','The name she is known by in the halls of the United Nations'],
+  ['Queen Mother of the African Union','For her work with the African Union and its member states'],
+  ['Queen Mother of Africa','For her lifelong ties across the continent'],
+  ['Mama Africa','An affectionate name for her across the Diaspora'],
+  ['Queen Mother of All African Descendants','Representing the 55 million displaced Africans of the Transatlantic Slave Trade'],
+  ['Queen Mother of Hip Hop','For her place in Harlem\'s Hip Hop lineage'],
+  ['Queen Mother of the Transatlantic Slave Trade','For her advocacy on the memory of the Transatlantic Slave Trade and reparations']]},
+ {g:'Royal & traditional names',items:[
+  ['Nana','Enstooled as Nana (Queen Mother) in Kpando, Volta Region, Ghana'],
+  ['Nana (Queen Mother) of North America','Blessed by the Asantehemaa, Nana Afia Kobi Serwaa Ampem II'],
+  ['Queen Mother in America for the Diaspora','Her Ashanti blessing, as told in her own biography'],
+  ['Queen Mother of the African Diaspora in America','Her recognition by Ashanti leadership in Ghana']]},
+ {g:'Offices & callings',items:[
+  ['Delois Mollel-Blakely','The name on her 1990 doctoral dissertation at Teachers College, Columbia University'],
+  ['Sister Noelita Marie','Her religious name with the Franciscan Handmaids of Mary, from 1958'],
+  ['The Harlem Street Nun','From her ministry on the streets of Harlem and the title of her autobiography'],
+  ['Community Mayor of Harlem','Installed by the Community Mayors, sworn in at City Hall'],
+  ['Goodwill Ambassador to Africa','Her long-standing ambassadorship for Africa'],
+  ['Global Ambassador for Africa at the United Nations','As described by Real Leaders in naming her a Frontier SDG Hero']]}
+];
+document.getElementById('agroups').innerHTML=ALIASES.map(a=>`<div class="agroup"><h3>${esc(a.g)}</h3><ul class="alist">${a.items.map(([n,d])=>`<li><b>${esc(n)}</b><span>${esc(d)}</span></li>`).join('')}</ul></div>`).join('');
+
+/* ---------- LINEAGE ---------- */
+const PEOPLE=[
+ {n:'Queen Mother Audley Moore',r:'Mentor & predecessor',d:'Harlem civil rights leader and pioneer of the reparations movement (1898–1997). Dr. Blakely served at her side for two decades.'},
+ {n:'Congresswoman Shirley Chisholm',r:'Founding Honorary Chairperson',d:'The first Black woman elected to Congress served as Honorary Chairperson of the New Future Foundation\'s original board and pledged her support at its 1973 groundbreaking.'},
+ {n:'Mwalimu Julius Nyerere',r:'Mentor',d:'Founding President of Tanzania and a leading voice of African self-reliance.'},
+ {n:'Dr. Angie Elizabeth Brooks',r:'Mentor',d:'Liberian diplomat and the first African woman to serve as President of the UN General Assembly.'}
+];
+document.getElementById('people').innerHTML=PEOPLE.map(p=>`<div class="person"><div class="sub">${esc(p.r)}</div><h3>${esc(p.n)}</h3><p style="margin-top:10px">${esc(p.d)}</p></div>`).join('');
+
+/* ---------- WORKS ---------- */
+const WORKS=[
+ {k:'book',c:'#e7b53b',t:'The Harlem Street Nun: Autobiography of Queen Mother Dr. Delois Blakely',m:'Volume 1 · 1987 · ISBN 978-1492289678',d:'Her own account of leaving the convent to minister on Harlem\'s streets.',buy:[['Barnes & Noble','https://www.barnesandnoble.com/w/the-harlem-street-nun-delois-blakely/1117512457'],['Amazon','https://www.amazon.com/Harlem-Street-Nun-Autobiography-Blakely/dp/1492289671']]},
+ {k:'book',c:'#c0392b',t:'Pilgrimage to Goree Island (The Harlem Street Nun)',m:'Volume 2 · 2015 · ISBN 978-1502370167',d:'A journey to Senegal\'s Goree Island and the memory of the Transatlantic Slave Trade.',buy:[['Blackwell\'s','https://blackwells.co.uk/bookshop/product/Pilgrimage-to-Goree-Island-by-Delois-Blakely-author-Jason-Antonio-Rosario-illustrator/9781502370167'],['Amazon','https://www.amazon.com/s?k=9781502370167']]},
+ {k:'book',c:'#f3e6c8',t:'Harriet Tubman: Military Scout and Tenacious Visionary',m:'Foreword by Queen Mother Dr. Delois Blakely · by Jean Marie Wiesen & Rita Daniels',d:'Traces Harriet Tubman\'s ancestral roots in Ghana, co-written by a Tubman descendant.',buy:[['Bookshop.org','https://bookshop.org/p/books/harriet-tubman-military-scout-and-tenacious-visionary-from-her-roots-in-ghana-to-her-legacy-on-the-eastern-shore-jean-marie-wiesen/243385b1617b5dd4'],['Politics and Prose','https://politics-prose.com/book/9781639368136']]},
+ {k:'book',c:'#1d6b3a',t:'Reflections During COVID-19 2020',m:'2021',d:'Her reflections on the pandemic year.',buy:[['Amazon','https://www.amazon.com/s?k=Reflections+During+COVID-19+2020+Delois+Blakely']]},
+ {k:'book',c:'#e0a03a',t:'Education for Self-Reliance: Education and National Development in Tanzania',m:'1990',d:'Her doctoral dissertation at Teachers College, Columbia University, on Tanzania\'s national philosophy of education under President Julius Nyerere, who mentored her. Indexed in ProQuest Dissertations & Theses (No. 9021297).',buy:[['View on ProQuest','https://www.proquest.com/openview/94222b4480560e5defbdf866fae5914d/1?pq-origsite=gscholar&cbl=18750&diss=y']]},
+ {k:'disc',t:'Music & poetry albums',m:'Album titles to be added',d:'Recordings dedicated to Black victims of police violence and of the Transatlantic Slave Trade.'},
+ {k:'disc',t:'"The Choice That I Made"',m:'Song by Kate Marlais',d:'A song written in tribute to her life and calling, performed at the University of Wolverhampton.',buy:[['Watch on YouTube','https://www.youtube.com/watch?v=CBU6nG1sh4I']]}
+];
+document.getElementById('shelf').innerHTML=WORKS.map(w=>`<div class="item${w.k==='book'?' book':''}"><div class="cover ${w.k==='disc'?'disc':''}" style="--c:${esc(w.c||'')}">${w.k==='book'?esc(w.t.split(/[:(]/)[0].trim()):''}</div><div><h3>${esc(w.t)}</h3><div class="sub" style="color:#c9dcc0;margin-bottom:6px">${esc(w.m)}</div><p>${esc(w.d)}</p>${w.buy?`<div class="buy">${w.buy.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${/^(Watch|View)/.test(n)?esc(n):'Buy at '+esc(n)}</a>`).join('')}</div>`:''}</div></div>`).join('');
+
+/* ---------- WATCH ---------- */
+const VIDEOS=[
+ {t:'Queen Mother',s:'Short documentary following her fight against a predatory eviction from her Harlem home',u:'https://www.youtube.com/watch?v=mReypugzgrI'},
+ {t:'D&A Live: "Queen Mother Delois Blakely"',s:'Season 1, Episode 19 · hosted by Danny & Althea · Paradise Studios NY',u:'https://www.youtube.com/watch?v=eaTH5KeG2AU'},
+ {t:'The Harlem Street Nun',s:'Interview with BASA News',u:'https://www.youtube.com/watch?v=P2WKVH_eiJ8'},
+ {t:'"I Can\'t Breathe"',s:'She recites a poem dedicated to George Floyd',u:'https://www.youtube.com/watch?v=nOQOVhhGCgs'},
+ {t:'Activist Delois Blakely honored in San Diego',s:'FOX 5 San Diego · honored by the Rev. Shane Harris',u:'https://www.youtube.com/watch?v=jD8jI7UtJrY'},
+ {t:'Lawsuit against companies that financed slave-trade fleets',s:'Associated Press footage · March 30, 2004 · she speaks as a plaintiff',u:'https://www.youtube.com/watch?v=jZxXerG4E1M'},
+ {t:'"The Choice That I Made," live performance',s:'Song by Kate Marlais in her honor · University of Wolverhampton, England',u:'https://www.youtube.com/watch?v=CBU6nG1sh4I'},
+ {t:'A motivational word with Roxy Ndebumadu',s:'Behind-the-scenes clip · July 29, 2025',u:'https://www.roxyndebumadu.com/media/v/delois-blakely-from-sister-act-shares-motivational-word-w-roxy'},
+ {t:'Former nun says Disney stole Sister Act, Part 3',s:'November 2011 · on her lawsuit',u:'https://www.youtube.com/watch?v=MPQnevz6bns'},
+ {t:'Her mentor: Audley "Queen Mother" Moore interview',s:'The Flo Kennedy Show · 1985',u:'https://www.youtube.com/watch?v=AQHixAItcIg'}
+];
+document.getElementById('vgrid').innerHTML=VIDEOS.map(v=>`<a class="vcard" href="${esc(v.u)}" target="_blank" rel="noopener"><div class="play"><span></span></div><div class="t"><b>${esc(v.t)}</b><small>${esc(v.s)}</small></div></a>`).join('');
+
+/* ---------- PRESS ---------- */
+const PRESS=[
+ {t:'Supporters fill the courtroom, but Blakely eviction hearing abruptly postponed',s:'New York Amsterdam News · September 17, 2026',u:'https://amsterdamnews.com/news/2026/09/17/blakely-eviction-hearing-abruptly-postponed/'},
+ {t:'César Acuña Núñez brings a vision of education, technology, and inclusion to the United Nations',s:'Hispanic PR Wire · September 14, 2026 · 20th International Human Rights Summit',u:'https://hispanicprwire.com/en/english-cesar-acuna-nunez-brings-a-vision-of-education-technology-and-inclusion-for-a-new-generation-to-the-united-nations/'},
+ {t:'Op-Ed: Africa Day at City Hall',s:'QNS · George Onuorah · May 26, 2026',u:'https://qns.com/2026/05/op-ed-africa-day-city-hall/'},
+ {t:'New Yorkers rally behind Queen Mother Blakely in fight to reclaim home',s:'Bronx Post · December 8, 2025',u:'https://bronxpost.com/new-yorkers-rally-behind-queen-mother-blakely-in-fight-to-reclaim-home/'},
+ {t:'Bir Tawil: how the "Kingdom of Kush" is to emerge from a stateless patch of desert',s:'blue News, Switzerland · 2025',u:'https://www.bluewin.ch/en/news/bir-tawil-how-the-kingdom-of-kush-is-to-be-created-from-a-stateless-patch-of-desert-li.2881261'},
+ {t:'Qu\'est-ce que le « Royaume de Koush » ?',s:'Ouest-France, France · July 28, 2025 · in French',u:'https://www.ouest-france.fr/leditiondusoir/2025-07-28/qu-est-ce-que-le-royaume-de-koush-ce-projet-fou-de-nouveau-pays-a-la-pointe-de-la-technologie-8f275539-bb17-4f78-907f-e94fb44c7c44'},
+ {t:'El Segundo Foro Cultural Global de Mazu llega a la sede de la ONU',s:'Mazu Forum · October 18, 2024 · in Spanish',u:'https://mazues.com/global-mazu-forum-un-2024-es'},
+ {t:'NY activists unite in rally to preserve Queen Mother Dr. Delois Blakely\'s historic residence',s:'Parkchester Times · December 6, 2023',u:'https://parkchestertimes.com/2023/12/06/ny-activists-unite-in-rally-to-preserve-queen-mother-dr-delois-blakelys-historic-residence/'},
+ {t:'Queen Mother Audley Moore: A stalwart in the struggle for civil rights',s:'New York Amsterdam News · May 16, 2024',u:'https://amsterdamnews.com/news/2024/05/16/queen-mother-audley-moore-a-stalwart-in-the-struggle-for-civil-rights/'},
+ {t:'Embajadora de Buena Voluntad de la ONU, Delois Blakely da conferencia en Tepeaca',s:'Tepeaca Noticias, Mexico · March 3, 2023 · in Spanish',u:'https://tepeacanoticias.com/2023/03/03/embajadora-de-buena-voluntad-de-la-onu-da-conferencia-en-tepeaca/'},
+ {t:'Kush : un nouveau royaume en Afrique',s:'Medianawplus, France · in French',u:'https://www.medianawplus.fr/kush-un-nouveau-royaume-en-afrique/'},
+ {t:'Address to the Mexican Congress\'s Parliament of Sustainable Peace for Indigenous Peoples, Mexico–Africa',s:'PR.com · January 17, 2022',u:'https://www.pr.com/press-release/853119'},
+ {t:'Queen Mother of African Diaspora in America to Biden: "Cut the check"',s:'The Black Wall Street Times · June 9, 2021',u:'https://theblackwallsttimes.com/2021/06/09/queen-mother-of-african-diaspora-in-america-to-biden-cut-the-check/'},
+ {t:'Celebrating Queen Mother: A Frontier SDG Hero',s:'Real Leaders · July 21, 2018',u:'https://real-leaders.com/?p=103379'},
+ {t:'Special Event in Observance of Human Rights Day',s:'UN Photo / Evan Schneider · December 12, 2017',u:'https://dam.media.un.org/asset-management/2AM9LOQ6NCA6'},
+ {t:'New Future Foundation statement to the United Nations',s:'UN Department of Economic and Social Affairs · June 20, 2014',u:'https://sdgs.un.org/statements/new-future-foundation-12488'},
+ {t:'Kwanzaa Celebration 2016: African Naming Ceremony by Queen Mother Dr. Delois Blakely',s:'Caribbean Life · 2016',u:'https://www.caribbeanlife.com/kwanzaa-celebration-2016'},
+ {t:'Queen Mothers of Africa reunite for NGO/CSW consultation day in Harlem',s:'New York Amsterdam News · February 26, 2015',u:'https://amsterdamnews.com/news/2015/02/26/queen-mothers-africa-reunite-ngocsw-consultation-d/'},
+ {t:'Paweł Althamer: Queen Mother of Reality',s:'Socrates Sculpture Park · 2014',u:'https://socratessculpturepark.org/es/artista/Pawel-Althamer/'},
+ {t:'Dr. Delois Blakely and the New Future Foundation',s:'Caribbean Life · 2013',u:'https://caribbeanlife.com/dr-delois-blakely-and-the-new-future-foundation'},
+ {t:'Open letter to President Barack Obama',s:'Caribbean Life · by Dr. Delois Blakely',u:'https://www.caribbeanlife.com/open-letter-to-president-barack-obama'},
+ {t:'Nun Sues Disney for $1B Over "Sister Act"',s:'TheWrap · 2012',u:'https://www.thewrap.com/nun-sues-disney-1b-over-sister-act-54361'},
+ {t:'Harlem Nun Sues Disney',s:'BET · November 2011',u:'https://www.bet.com/article/bild84/harlem-nun-sues-disney'},
+ {t:'A Woman With a Cause: Reparations',s:'Black Enterprise · Joyce Jones · January 19, 2009',u:'https://www.blackenterprise.com/a-woman-with-a-cause-reparations/'},
+ {t:'Harlem\'s Queen Mother, by Acclaim; Honorary Mayor Traded Convent for Life of Street Charity',s:'The New York Times · Alan Feuer · May 20, 2003',u:''},
+ {t:'"The Choice That I Made," live at the University of Wolverhampton',s:'YouTube · England',u:'https://www.youtube.com/watch?v=CBU6nG1sh4I'},
+ {t:'The Community Mayor of Harlem',s:'HarlemLive profile',u:'https://harlemlive.org/community/peeps/Mayorharlem/index.html'},
+ {t:'Queen Mother Dr. Delois Blakely\'s bio',s:'Black Liberation Church',u:'https://www.blackliberationchurch.org/blakely'},
+ {t:'New Future Foundation: About us',s:'newfuturefoundation.org',u:'https://newfuturefoundation.org/about-us.html'},
+ {t:'Delois Blakely',s:'Wikipedia',u:'https://en.wikipedia.org/wiki/Delois_Blakely'}
+];
+document.getElementById('presslist').innerHTML=PRESS.map(p=>`<li>${p.u?`<a href="${esc(p.u)}" target="_blank" rel="noopener">${esc(p.t)}</a>`:`<b>${esc(p.t)}</b>`}<div class="sub">${esc(p.s)}</div></li>`).join('');
+
+/* ---------- GALLERY ----------
+   Photos are listed in gallery.js (edit that file to add or change photos). */
+const CATS={all:'All',world:'Around the world',parades:'Parades',community:'Community',youth:'Youth',events:'Galas & ceremonies',un:'United Nations',portraits:'Portraits'};
+let GALLERY=Array.isArray(window.GALLERY)?window.GALLERY.slice():[];
+const PAGE=24;let cur='all',shown=[],limit=PAGE;
+const mas=document.getElementById('masonry'),fil=document.getElementById('filters'),more=document.getElementById('more');
+const count=k=>k==='all'?GALLERY.length:GALLERY.filter(g=>g.cat===k).length;
+const renderFilters=()=>{fil.innerHTML=Object.entries(CATS).filter(([k])=>count(k)).map(([k,v])=>`<button type="button" data-k="${esc(k)}" aria-pressed="${k===cur}">${esc(v)} <span class="n">${count(k)}</span></button>`).join('')};
+const renderGallery=()=>{
+  shown=GALLERY.filter(g=>cur==='all'||g.cat===cur);
+  const vis=shown.slice(0,limit);
+  mas.innerHTML=vis.length?vis.map((g,i)=>`<button type="button" class="gitem" data-i="${i}" aria-label="Open photo: ${esc(g.cap)}"><img src="${esc(g.src)}" alt="${esc(g.cap)}" loading="lazy" decoding="async"${g.w?` width="${+g.w}" height="${+g.h}"`:''} onerror="this.outerHTML='<div class=&quot;ph&quot;>Photo not found</div>'"><figcaption>${esc(g.cap)}<small>${esc(CATS[g.cat]||'')}</small></figcaption></button>`).join(''):'<p class="sub">No photos in this collection yet.</p>';
+  more.hidden=shown.length<=limit;
+  more.textContent=`Show more photos (${shown.length-limit} more)`;
+};
+fil.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.k;limit=PAGE;renderFilters();renderGallery()});
+more.addEventListener('click',()=>{limit+=PAGE;renderGallery()});
+document.getElementById('pick').addEventListener('change',e=>{
+  const files=[...e.target.files];if(!files.length)return;
+  GALLERY=files.map(f=>({src:URL.createObjectURL(f),cap:f.name.replace(/\.[^.]+$/,'').replace(/[-_]+/g,' '),cat:'community'})).concat(GALLERY);
+  cur='all';limit=PAGE;renderFilters();renderGallery();
+});
+/* lightbox */
+const lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg'),lbcap=document.getElementById('lbcap');let li=0;
+const open=i=>{const g=shown[i];if(!g)return;li=i;lbimg.src=g.src;lbimg.alt=g.cap;lbcap.textContent=`${g.cap}  ·  ${i+1} of ${shown.length}`;lb.classList.add('on');document.getElementById('lbclose').focus()};
+const step=d=>{if(!shown.length)return;open((li+d+shown.length)%shown.length)};
+const close=()=>lb.classList.remove('on');
+mas.addEventListener('click',e=>{const b=e.target.closest('.gitem');if(b&&b.querySelector('img'))open(+b.dataset.i)});
+document.getElementById('lbclose').onclick=close;document.getElementById('lbprev').onclick=()=>step(-1);document.getElementById('lbnext').onclick=()=>step(1);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+renderFilters();renderGallery();
+const fromHash=()=>{if(location.hash==='#gallery-world'){cur='world';limit=PAGE;renderFilters();renderGallery();setTimeout(()=>document.getElementById('gallery').scrollIntoView(),50)}};
+window.addEventListener('hashchange',fromHash);
+const fab=document.getElementById('fab'),works=document.getElementById('works');
+const fo=new IntersectionObserver(es=>{for(const e of es)fab.classList.toggle('off',e.isIntersecting)});fo.observe(works);
+fromHash();
+/* ---------- DONATE: paste the Stripe Payment Link between the quotes ---------- */
+const DONATE_URL='';
+const db=document.getElementById('donatebtn'),dn=document.getElementById('donatenote');
+if(DONATE_URL){db.href=DONATE_URL;db.target='_blank';db.rel='noopener';dn.textContent='Secure payment through Stripe.';}
+else{db.setAttribute('aria-disabled','true');db.addEventListener('click',e=>e.preventDefault());}
+}
+</script>
+</body>
+</html>
